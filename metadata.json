@@ -1,0 +1,5 @@
+{
+  "name": "SecureVote EVM System",
+  "description": "A full-featured electronic voting system with an Admin Panel for election management and a Voter Unit with EVM-style interface. Features live results, secure voter verification, and AI-powered election analysis.",
+  "requestFramePermissions": []
+}
